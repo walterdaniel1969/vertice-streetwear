@@ -1,0 +1,41 @@
+<!doctype html><html lang="es-AR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VÉRTICE — Streetwear femenino argentino</title>
+<meta name="description" content="Descubrí los looks de Vértice. Buzos, camperas y accesorios urbanos con envíos a toda Argentina.">
+<meta property="og:title" content="VÉRTICE · La calle es tuya"><meta property="og:description" content="Streetwear femenino desde Buenos Aires. Explorá la colección y armá tu look."><meta property="og:type" content="website"><meta property="og:locale" content="es_AR">
+<link rel="icon" href="logo/v.svg"><link rel="stylesheet" href="css/estilos.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"VÉRTICE","currenciesAccepted":"ARS","areaServed":"Argentina"}</script>
+</head><body>
+<div class="loader"><img src="logo/principal.svg" alt="Vértice"></div>
+<header><a href="#inicio"><img src="logo/principal.svg" alt="Vértice inicio"></a>
+<nav><a href="#tienda">Tienda</a><a href="#looks">Outfits</a><a href="#especial">Edición 3D</a><a href="#book">Lookbook</a></nav>
+<div class="tools"><button aria-label="Buscar" id="search"></button><button aria-label="Carrito" id="bag"><b id="count">0</b></button><button class="wa" aria-label="WhatsApp"></button><button id="menu" aria-expanded="false" aria-label="Menú"></button></div></header>
+<main>
+<!-- Portada de campaña -->
+<div id="inicio"><div class="sun"></div><div class="gridlines"></div><canvas id="dust"></canvas>
+<div class="hero-model"></div>
+<div class="copy"><small><i></i> Colección 01 &nbsp; / &nbsp; Buenos Aires</small>
+<h1>Nuevo<br>Drop<span>.</span></h1><p>La calle es tuya.</p>
+<div class="actions"><a class="btn orange" href="#tienda">Ver colección <strong>↗</strong></a><button class="btn wa">Comprar por WhatsApp</button></div></div>
+<div class="rail"><a href="#looks">↓ &nbsp; Explorá</a><button id="pause" aria-label="Pausar movimiento">II</button><div class="pager"><button aria-label="Anterior">←</button><small id="page"></small><button aria-label="Siguiente">→</button></div></div></div>
+<div class="ticker"><div></div></div>
+<section id="looks"><div><small>01 / Estilismo</small><h2>Los looks</h2><div id="thumbs"></div></div>
+<div><div class="figure"></div><div class="controls"><button aria-label="Look anterior">←</button><button id="turn">Girar ↻</button><button aria-label="Look siguiente">→</button></div></div>
+<div id="description" aria-live="polite"></div></section>
+<div id="categories"></div>
+<section id="especial"><div class="viewer" tabindex="0" role="group" aria-label="Gorra 3D, usá flechas para girar"></div><div><small>02 / Objeto 3D · Arrastrá para girar</small><div id="feature"></div></div></section>
+<section id="tienda"><small>03 / Todas las piezas</small><h2>Colección</h2><div id="filters"></div><div id="products"></div></section>
+<div class="banner"><div class="banner-model"></div><a href="#tienda">Nueva temporada ↗</a></div>
+<section id="book"><small>04 / Buenos Aires</small><h2>Lookbook</h2><div id="street"></div></section>
+<div class="banner sale"><a href="#tienda">Sale / Sale / Sale ↗</a></div>
+<section id="extras"><div id="benefits"></div><article><small>Comunidad · Reseñas de ejemplo</small><div id="review"></div><button id="nextReview">Otra reseña →</button></article></section>
+</main>
+<footer><div><h2>Antes que nadie</h2><p>Enterate de los próximos drops.</p>
+<form><input type="email" required placeholder="Tu correo electrónico" aria-label="Tu correo electrónico"><button>Suscribirme ↗</button></form><p role="status" id="message"></p></div>
+<div><a href="#inicio"><img src="logo/principal.svg" alt="Vértice inicio"></a><p>Buenos Aires, Argentina</p><a href="#tienda">Tienda</a> · <a href="#looks">Outfits</a> · <button class="wa">WhatsApp</button> <span id="ig"></span><div id="pay"></div></div></footer>
+<button class="wa float" aria-label="Hablar por WhatsApp"></button>
+<dialog data-lenis-prevent aria-label="Tienda"><button id="close" aria-label="Cerrar">×</button><div id="panel"></div></dialog>
+<script src="js/arte.js"></script><script src="js/carrito.js"></script><script src="js/main.js"></script>
+<script src="lib/three.js"></script><script src="js/tresd.js"></script>
+<script src="lib/gsap.js"></script><script src="lib/scroll.js"></script><script src="lib/lenis.js"></script><script src="js/movimiento.js"></script>
+</body></html>

@@ -1,0 +1,22 @@
+# VÉRTICE
+Descomprimí el ZIP y abrí index.html en un navegador actualizado. Conservá las rutas. Los scripts clásicos, SVG y la fuente se cargan localmente. Si tu navegador restringe file://, usá la vista previa del hosting. En file:// la persistencia del almacenamiento depende del navegador. Con WebGL2 desactivado se muestra una gorra SVG.
+
+## Antes de vender
+1. Buscá VÉRTICE, Vértice y La calle es tuya en HTML, JS y logo/*.svg para reemplazar la identidad propuesta. Verificá el ancho del nuevo nombre. Ajustá el JSON-LD y metadatos del head. Agregá og:url y og:image con URLs HTTPS absolutas al tener dominio y una portada social 1200 × 630.
+2. En js/carrito.js configurá config.whatsapp con el número completo (549 seguido por código de área y número, sin 0 ni 15), config.instagram sin @ y config.newsletter con una URL HTTPS que acepte POST de formulario con campo email y devuelva 2xx al registrar el correo. Si está en otro dominio habilitá CORS para la tienda. Nunca pongas claves privadas en JS. Sin configuración se abre el selector de WhatsApp, Instagram queda oculto y el formulario guarda solo el último correo local de prueba. El cliente confirma el envío en WhatsApp.
+3. Revisá items, colors y las condiciones en cart(). El envío de ejemplo cuesta $ 6.500 y se bonifica desde $ 180.000. El catálogo y el stock son estáticos. Actualizá también los textos de cuotas, talles, medios de pago y beneficios. No se procesan pagos ni se reserva inventario. Reemplazá quote() en js/main.js con testimonios autorizados y actualizá la etiqueta en index.html. Agregá información fiscal, privacidad, consentimiento y condiciones de compra y devolución aplicables antes de abrir ventas.
+
+## Archivos y reemplazo de arte
+- index.html contiene estructura y SEO. css/estilos.css controla diseño y adaptación. diseno.md explica el sistema. logo/ contiene SVG. lib/ reúne Three.js, GSAP, ScrollTrigger, Lenis y Anton.
+- js/main.js monta las secciones. js/movimiento.js anima y configura el visor. js/tresd.js dibuja la gorra. js/carrito.js maneja pedidos y formularios.
+- Creá fotos/ junto a index.html. En js/arte.js las funciones model y product devuelven cadenas SVG. Podés devolver en su lugar una etiqueta img con src relativo a index.html, alt descriptivo, width y height. Usá WebP o AVIF y loading="lazy" salvo en la portada. Para cada selector de CSS que termina en svg agregá su equivalente img con object-fit:contain y anulá el ancho global de img. Conservá los contenedores.
+- .hero-model en showHero usa retratos recortados transparentes de 1320 × 1430. Los índices 0 a 3 corresponden a urbano, deportivo, noche y oversize. #thumbs usa los mismos recortes. .figure en figure usa cuerpo completo de 960 × 1770 con vistas 0 frente, 1 perfil, 2 espalda y 3 perfil opuesto. Mantené encuadre y eje. El giro se compone de vistas discretas con transición CSS.
+- .piece-0 a .piece-5, .alternate, .category-art y .preview usan fotos cuadradas de 1000 px en orden buzo, campera, pantalón, zapatillas, gorra y lentes. Vinculá cada color a su archivo en product y en quick para conjuntos. La segunda vista actual muestra otra variante reflejada. Para conservar el 3D dejá .viewer intacto.
+- .banner-model usa un retrato. .scene-0 a .scene-3 en street admiten escenas completas de 1200 × 1600 en lugar de los dos SVG superpuestos. .avatar en quote admite retratos cuadrados de 128 px.
+
+## Publicar con dominio propio en un hosting con cPanel
+1. Registrá el dominio a tu nombre. En el panel del hosting abrí Dominios, Crear dominio y asignale una raíz vacía. Anotá la IP IPv4 del servidor.
+2. En Administrador de archivos subí el ZIP y extraelo. Mové el contenido de vertice/ a esa raíz, con index.html directamente en ella. Conservá css/, js/, lib/ y logo/. Retirá el ZIP y la documentación de la raíz pública.
+3. En el proveedor DNS creá un registro A para @ con esa IPv4 y un CNAME para www con el dominio raíz como destino. Conservá los registros del correo y resolvé conflictos previos de esos dos nombres con el hosting.
+4. Cuando resuelva el DNS, ejecutá AutoSSL en Estado SSL/TLS para ambos nombres. Activá Forzar redirección HTTPS en Dominios. Elegí una dirección canónica y redirigí la otra desde Redirecciones.
+5. Probá las dos direcciones en incógnito, confirmá el certificado, el destinatario y el contenido de un pedido, el alta real de un correo de prueba y la vista previa social. No hace falta compilar.
